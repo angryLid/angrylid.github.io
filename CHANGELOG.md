@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Revision 2026-12
+
+- Supported `models` post metadata with a bottom attribution note and vendor icons
+
 ## Revision 2026-09
 
 - Removed the Thoughts feature entirely: deleted the /thoughts route (with Giscus comments), the NavMenu Posts/Thoughts tab bar, and the now-orphaned Giscus component
